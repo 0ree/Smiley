@@ -2,6 +2,8 @@
 
 ## Date:
 04-12-2026
+## Name: Deeban B  
+## Reg.Number: 26010493
 
 ## AIM:
 To design a web-based drawing application using HTML5 Canvas and JavaScript.
@@ -35,7 +37,7 @@ The application source code is available in:
 
 ## OUTPUT
 
-![Canvas Studio Drawing App](output.png)
+![Canvas Studio Drawing App](https://1drv.ms/i/c/9daa1bad32a58b4f/IQDLVy3Uw6ncSLefNKHx26KzATiJ7T6NCKqZxV8OZlYfMog?e=ScLpcF)
 
 ## RESULT
 Thus, the HTML5 Canvas drawing application was successfully implemented and executed.
