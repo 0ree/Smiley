@@ -37,7 +37,7 @@ The application source code is available in:
 
 ## OUTPUT
 
-![Canvas Studio Drawing App](https://1drv.ms/i/c/9daa1bad32a58b4f/IQDLVy3Uw6ncSLefNKHx26KzATiJ7T6NCKqZxV8OZlYfMog?e=ScLpcF)
+![Canvas Studio Drawing App](output.png)
 
 ## RESULT
 Thus, the HTML5 Canvas drawing application was successfully implemented and executed.
